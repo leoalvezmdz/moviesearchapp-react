@@ -1,0 +1,73 @@
+h1{
+    color: #fff;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+
+}
+
+input[type="text"]{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    width: 400px;
+    margin-right: 10px;
+}
+
+input[type="text"]:focus{
+    outline: none;
+    border: 3px solid #0077b6;
+}
+
+button.btn[type="submit"]{
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    background-color: #0077b6;
+    color: #fff;
+    cursor: pointer;
+
+}
+
+button.btn:hover{
+    background-color: #006699;
+
+}
+
+.movie-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.movie-card{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 15px;
+    background-color: #7a1919;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.movie-card img{
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.movie-card h3{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.movie-card p{
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
